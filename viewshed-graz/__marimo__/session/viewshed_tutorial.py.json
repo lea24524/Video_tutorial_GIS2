@@ -1,0 +1,28 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "6f542e50-71a9-4b60-8024-8bad1ed39819",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "c2fddf94-ff0d-4b4b-998c-35ab991e3b01",
+      "code_hash": "0ee7061945af643545a56e04bf226763",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
