@@ -1,5 +1,5 @@
 [project]
-name = "viewshed-graz"
+name = "buffer_vs_network"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -11,10 +11,6 @@ dependencies = [
     "ipykernel>=7.4.0",
     "marimo>=0.26.1",
     "matplotlib>=3.11.2",
-    "rasterio>=1.5.2",
-    "rioxarray>=0.23.0",
-    "xarray-spatial>=0.10.20",
-    "owslib>=0.34.0",
     "osmnx>=2.2.0",
     "geopandas>=1.2.1",
     "shapely>=2.2.0",

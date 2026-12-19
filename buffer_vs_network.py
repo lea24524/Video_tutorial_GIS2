@@ -99,12 +99,12 @@ def _(x, y):
 
 
 @app.cell
-def _(Point, gpd, graph_projected, x, y):
+def _(Point, gpd, x, y):
     # this is the start_node in projected coordinates
 
-    pt_node_wgs = gpd.GeoSeries([Point(x, y)], crs="EPSG:4326")
-    pt_node_projected = pt_node_wgs.to_crs(graph_projected.graph["crs"])
-    return
+    pt_node_projected = gpd.GeoSeries([Point(x, y)], crs="EPSG:32633")
+
+    return (pt_node_projected,)
 
 
 @app.cell
@@ -162,7 +162,7 @@ def _(gdf_graph_reach):
 def _(gdf_graph_reach):
     shape = gdf_graph_reach.geometry.union_all().convex_hull
     print(shape.area)
-    return
+    return (shape,)
 
 
 @app.cell
@@ -173,18 +173,27 @@ def _(gdf_graph_full, gdf_graph_reach):
 
 
 @app.cell
-def _(
-    circle,
-    gdf_graph_full,
-    gdf_graph_reach,
-    gpd,
-    graph_projected,
-    start_node,
-):
+def _(circle, gdf_graph_full, gdf_graph_reach, gpd, pt_node_projected, shape):
     ax3 = gdf_graph_full.plot(color="lightgrey", linewidth=0.5)
-    gdf_graph_reach.plot(ax=ax3, color="red")
-    gpd.GeoSeries([circle], crs="EPSG:32633").plot(ax=ax3, facecolor="none", edgecolor="blue")
-    gpd.GeoSeries([graph_projected.nodes[start_node]], crs="EPSG:32633").plot(ax=ax3, color="black", markersize=40)
+    gdf_graph_reach.plot(ax=ax3, color="red", zorder = 2)
+    gpd.GeoSeries([circle], crs="EPSG:32633").plot(ax=ax3, facecolor="none", edgecolor="blue", zorder =3)
+    pt_node_projected.plot(ax=ax3, color="black", markersize=40, zorder = 4)
+    gpd.GeoSeries([shape], crs="EPSG:32633").plot(ax=ax3, facecolor="none", edgecolor="green", zorder = 5)
+    return
+
+
+@app.cell
+def _(pt_node_projected):
+    print(pt_node_projected.crs)
+    return
+
+
+@app.cell
+def _(circle, reach, shape):
+    print(len(reach.nodes))
+    print(shape.area)
+    print(circle.area)
+    print(shape.area / circle.area * 100)
     return
 
 
