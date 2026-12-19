@@ -1,0 +1,417 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "7ed710aa-5e4a-4eeb-a887-848eb1159a51",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "150ce4c6-606b-4a92-920a-08f50063a09d",
+      "code_hash": "6d87e7a1a71aa02d98ab91d0fbe163dd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "de9e32b8-ce31-4563-9520-b8d5959f222b",
+      "code_hash": "c49febe5622762f0f73ee9b1c4e8ef12",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "f96c7c47-e0cc-4b81-aad8-00f0003660f3",
+      "code_hash": "8bb8d083a15c6f9d5993f91a0ad41dc7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "(47.0778573, 15.4498491)\n47.0778573\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "0c498ec1-2eb1-41db-9d3f-8d12be0a3356",
+      "code_hash": "767d02dc7716556905f8f7218b9919e2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "b75a9a99-e1d8-42de-9000-2ad2b3e1ded2",
+      "code_hash": "ac0130f1f6e284669a8c2f444aad5964",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[6177, 15056, \"epsg:4326\"]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "6758ba32-a42f-4be5-83e4-2bac7eb149c9",
+      "code_hash": "475de7c24eafe93bdc6a74b6eca11ff1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "2de7d8ac-b626-4b94-a1df-64fafe3728fa",
+      "code_hash": "cec7803f84ce3b66f8f3cdb5eb2df9f0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "4b61c54a-3669-49f1-87db-1bb597b14afc",
+      "code_hash": "c12e5b58a031301ce15261510624ebbf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&lt;Projected CRS: EPSG:32633&gt;\nName: WGS 84 / UTM zone 33N\nAxis Info [cartesian]:\n- E[east]: Easting (metre)\n- N[north]: Northing (metre)\nArea of Use:\n- name: Between 12\u00b0E and 18\u00b0E, northern hemisphere between equator and 84\u00b0N, onshore and offshore. Austria. Bosnia and Herzegovina. Cameroon. Central African Republic. Chad. Congo. Croatia. Czechia. Democratic Republic of the Congo (Zaire). Gabon. Germany. Hungary. Italy. Libya. Malta. Niger. Nigeria. Norway. Poland. San Marino. Slovakia. Slovenia. Svalbard. Sweden. Vatican City State.\n- bounds: (12.0, 0.0, 18.0, 84.0)\nCoordinate Operation:\n- name: UTM zone 33N\n- method: Transverse Mercator\nDatum: World Geodetic System 1984 ensemble\n- Ellipsoid: WGS 84\n- Prime Meridian: Greenwich\n</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ce04683f-72f8-460b-9141-77b85fb9a756",
+      "code_hash": "1210fbe6529cd09735d83896cd904f41",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "45e66fd2-1b88-4d5a-bab8-7a70525afdaf",
+      "code_hash": "18460fb3bd9915e051f83c0d9151fcb2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "1437286872\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "99a6d6ac-359a-412c-a282-59793ba9337d",
+      "code_hash": "9faba945c5313d5414cea7b53ae58811",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "{'y': 5213923.996359379, 'x': 534142.1966770155, 'street_count': 3}\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "a14ee15e-ccaa-47a9-8d7e-ccdf98a5f0cc",
+      "code_hash": "76e3a1cffe73b35e80c9578172c4e127",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "7a493996-06a5-4e5b-b899-1339651f732e",
+      "code_hash": "0b5161ec8ab6cbe16cfda91887b7b5ef",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "534142.1966770155 5213923.996359379\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "96badb29-2580-4083-9a9b-9cb241bc4bb0",
+      "code_hash": "13dfa282898e56c90d8fedfca213796c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "3a3ddf15-ed8b-469b-a922-e3670229a7a3",
+      "code_hash": "03d5262471fcc3f95af72fb36be64b67",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "77a0d0af-24d1-4ae9-8d72-72d55306289c",
+      "code_hash": "b8012822bb7e95237e7366d63dacf5a7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0    POINT (534150.299 5213914.341)\ndtype: geometry\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "868a1476-b6e0-4539-b62c-d07233bb5867",
+      "code_hash": "9fae3669791b7b7044d2e985e0aa99da",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "9aed7244-73c4-4ebc-ae5b-b61c0e01152c",
+      "code_hash": "c1adb9eac24892c7c9ad53abcbd2c4c1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "MultiDiGraph with 1267 nodes and 3020 edges\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "57a6d69c-db27-4425-9598-110df60689e2",
+      "code_hash": "4a3ed8ca3886f14622e4840417a87871",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "2007391.0339495945\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "ba539b0c-5d16-448d-a2ee-84de6a5600c2",
+      "code_hash": "673ad53443a44c1a6f8c152b32f418a5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "c7e6179c-7f16-4f30-b1a2-6c712e4123af",
+      "code_hash": "bcc3e2a28c8b482c9ba0fede598e7d19",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "                                  osmid  highway maxspeed  \\\nu           v           key                                 \n1123713030  1010669148  0      93062733  service       30   \n14501969962 14501969971 0    1595560333  service      NaN   \n            14501969970 0    1595560332  service      NaN   \n            14501969973 0    1595560333  service      NaN   \n14501969970 14501969962 0    1595560332  service      NaN   \n\n                                             name  oneway reversed     length  \\\nu           v           key                                                     \n1123713030  1010669148  0    Aigner-Rollett-Allee   False     True  52.275806   \n14501969962 14501969971 0                     NaN   False    False   6.306395   \n            14501969970 0                     NaN   False     True  38.153781   \n            14501969973 0                     NaN   False     True  10.850647   \n14501969970 14501969962 0                     NaN   False    False  38.153781   \n\n                                                                      geometry  \\\nu           v           key                                                      \n1123713030  1010669148  0    LINESTRING (534255.599 5214424.674, 534252.744...   \n14501969962 14501969971 0    LINESTRING (534444.218 5213549.649, 534440.428...   \n            14501969970 0    LINESTRING (534444.218 5213549.649, 534450.941...   \n            14501969973 0    LINESTRING (534444.218 5213549.649, 534446.84 ...   \n14501969970 14501969962 0    LINESTRING (534462.9 5213578.885, 534464.275 5...   \n\n                              service lanes access width tunnel bridge area  \nu           v           key                                                  \n1123713030  1010669148  0    driveway   NaN    NaN   NaN    NaN    NaN  NaN  \n14501969962 14501969971 0    driveway   NaN    NaN   NaN    NaN    NaN  NaN  \n            14501969970 0    driveway   NaN    NaN   NaN    NaN    NaN  NaN  \n            14501969973 0    driveway   NaN    NaN   NaN    NaN    NaN  NaN  \n14501969970 14501969962 0    driveway   NaN    NaN   NaN    NaN    NaN  NaN  \n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "85b3bced-854f-4a74-b9d1-9c48ac7c1a22",
+      "code_hash": "5e4ef19b8bb5b0c565937cd505e222d3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "EPSG:32633\nu            v            key\n1123713030   1010669148   0      52.303739\n14501969962  14501969971  0       6.309868\n             14501969970  0      38.175817\n             14501969973  0      10.851723\n14501969970  14501969962  0      38.175817\n                                   ...    \n1123712963   1394059811   0       4.014102\n             1010669148   0      49.454039\n             6993878426   0      68.089869\n299458520    1722357638   0       4.054448\n26755065     4437990420   0       7.725761\nLength: 3020, dtype: float64\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "9fbb67cb-f0d8-4f12-935a-18fbf85110ec",
+      "code_hash": "8ed1459486010fe8d3270d6d1efc4f91",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "998051.8311027191\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "9130577e-258e-4d85-be58-6c10c26f8d8b",
+      "code_hash": "9350e0def7706f61fd07b9aa9b3e2b5e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>15056</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dc5a06ee-bab0-48ef-8c9a-bf2c3c0c26dd",
+      "code_hash": "4a28d9e76e915d053dc05daa30b40be0",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Non geometry data passed to GeoSeries constructor, received data of dtype 'object'",
+          "traceback": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/geoseries.py\"</span>, line <span class=\"m\">221</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"n\">data</span> <span class=\"o\">=</span> <span class=\"n\">from_shapely</span><span class=\"p\">(</span><span class=\"n\">data</span><span class=\"p\">,</span> <span class=\"n\">crs</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/array.py\"</span>, line <span class=\"m\">204</span>, in <span class=\"n\">from_shapely</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">TypeError</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s2\">\"Input must be valid geometry objects: </span><span class=\"si\">{</span><span class=\"n\">geom</span><span class=\"si\">}</span><span class=\"s2\">\"</span><span class=\"p\">)</span>\n<span class=\"gr\">TypeError</span>: <span class=\"n\">Input must be valid geometry objects: {'y': 5213923.996359379, 'x': 534142.1966770155, 'street_count': 3}</span>\n\n<span class=\"gt\">During handling of the above exception, another exception occurred:</span>\n\n<span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/var/folders/_7/rf53758s1h76pwgg_hfcm1100000gn/T/marimo_83041/__marimo__cell_dc5a06ee-bab0-48ef-8c9a-bf2c3c0c26dd_.py\"</span>, line <span class=\"m\">4</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">gpd</span><span class=\"o\">.</span><span class=\"n\">GeoSeries</span><span class=\"p\">([</span><span class=\"n\">graph_projected</span><span class=\"o\">.</span><span class=\"n\">nodes</span><span class=\"p\">[</span><span class=\"n\">start_node</span><span class=\"p\">]],</span> <span class=\"n\">crs</span><span class=\"o\">=</span><span class=\"s2\">\"EPSG:32633\"</span><span class=\"p\">)</span><span class=\"o\">.</span><span class=\"n\">plot</span><span class=\"p\">(</span><span class=\"n\">ax</span><span class=\"o\">=</span><span class=\"n\">ax3</span><span class=\"p\">,</span> <span class=\"n\">color</span><span class=\"o\">=</span><span class=\"s2\">\"black\"</span><span class=\"p\">,</span> <span class=\"n\">markersize</span><span class=\"o\">=</span><span class=\"mi\">40</span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/geoseries.py\"</span>, line <span class=\"m\">223</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">TypeError</span><span class=\"p\">(</span>\n<span class=\"gr\">TypeError</span>: <span class=\"n\">Non geometry data passed to GeoSeries constructor, received data of dtype 'object'</span>\n</pre></div>\n</span>"
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/geoseries.py\"</span>, line <span class=\"m\">221</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"n\">data</span> <span class=\"o\">=</span> <span class=\"n\">from_shapely</span><span class=\"p\">(</span><span class=\"n\">data</span><span class=\"p\">,</span> <span class=\"n\">crs</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/array.py\"</span>, line <span class=\"m\">204</span>, in <span class=\"n\">from_shapely</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">TypeError</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s2\">\"Input must be valid geometry objects: </span><span class=\"si\">{</span><span class=\"n\">geom</span><span class=\"si\">}</span><span class=\"s2\">\"</span><span class=\"p\">)</span>\n<span class=\"gr\">TypeError</span>: <span class=\"n\">Input must be valid geometry objects: {'y': 5213923.996359379, 'x': 534142.1966770155, 'street_count': 3}</span>\n\n<span class=\"gt\">During handling of the above exception, another exception occurred:</span>\n\n<span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/var/folders/_7/rf53758s1h76pwgg_hfcm1100000gn/T/marimo_83041/__marimo__cell_dc5a06ee-bab0-48ef-8c9a-bf2c3c0c26dd_.py\"</span>, line <span class=\"m\">4</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">gpd</span><span class=\"o\">.</span><span class=\"n\">GeoSeries</span><span class=\"p\">([</span><span class=\"n\">graph_projected</span><span class=\"o\">.</span><span class=\"n\">nodes</span><span class=\"p\">[</span><span class=\"n\">start_node</span><span class=\"p\">]],</span> <span class=\"n\">crs</span><span class=\"o\">=</span><span class=\"s2\">\"EPSG:32633\"</span><span class=\"p\">)</span><span class=\"o\">.</span><span class=\"n\">plot</span><span class=\"p\">(</span><span class=\"n\">ax</span><span class=\"o\">=</span><span class=\"n\">ax3</span><span class=\"p\">,</span> <span class=\"n\">color</span><span class=\"o\">=</span><span class=\"s2\">\"black\"</span><span class=\"p\">,</span> <span class=\"n\">markersize</span><span class=\"o\">=</span><span class=\"mi\">40</span><span class=\"p\">)</span>\n<span class=\"w\">    </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/Users/lea/git_projects/Video_tutorial_GIS2/viewshed-graz/.venv/lib/python3.12/site-packages/geopandas/geoseries.py\"</span>, line <span class=\"m\">223</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">TypeError</span><span class=\"p\">(</span>\n<span class=\"gr\">TypeError</span>: <span class=\"n\">Non geometry data passed to GeoSeries constructor, received data of dtype 'object'</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
+    }
+  ]
+}
