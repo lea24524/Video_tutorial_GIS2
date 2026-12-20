@@ -1,17 +1,26 @@
-# Video_tutorial_GIS2
-video tutorial of a cool little thing I don't know yet what that is.
+# Video tutorial: Buffer vs Network
 
-Maybe exploring a Data set? Air quality? 
-
-
-DGM von GIS Steiermark,
-Flugperiode 2008 bis 2012
-
-comparing different levels of the Elisabeth-Hochhaus? 
+## 800m walk from Uni Graz
 
 
-### Further reading and documentation 
-https://xarray-spatial.readthedocs.io/en/stable/reference/_autosummary/xrspatial.viewshed.viewshed.html?utm_source=chatgpt.com
+Does a 800m circle really show how far I can walk in 10 minutes?
 
-### citation 
-????
+This video tutorial compares shortly a set radius of 800m to where you can actually go by walking 800m (= service area) 
+For this, the function networkx.ego_graph from the networkx library is used.
+
+### Instructions
+
+For running the code, clone the repository in VSCode and install the dependencies using uv sync.
+Then, select the script buffer_vs_network.py and run it!
+
+### Further reading
+
+https://networkx.org/documentation/stable/
+
+### Citation 
+
+Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities with OSMnx. Geographical Analysis 57 (4), 567-577. doi:10.1111/gean.70009
+
+### Declaration of AI use
+
+AI was used to assist with coding (debugging, explanations, hints) and setting up the environment. 
