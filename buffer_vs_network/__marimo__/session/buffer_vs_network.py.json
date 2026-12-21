@@ -12,6 +12,12 @@
       "console": []
     },
     {
+      "id": "229e4ffc-75ed-49c7-8249-ea3e2cb4be85",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
       "id": "MJUe",
       "code_hash": "e17cf983cb3bd5e203eb2fc2ca602ad5",
       "outputs": [
@@ -176,7 +182,7 @@
     },
     {
       "id": "ZBYS",
-      "code_hash": "37ef797ca22c4b87e7fcd51b90b5f058",
+      "code_hash": "e55fe5e285da5ceaa8f0c0480c6b67f8",
       "outputs": [
         {
           "type": "data",
@@ -189,10 +195,16 @@
         {
           "type": "stream",
           "name": "stdout",
-          "text": "Percentage of the 800m buffer zone that is actually reachable in a 800m walk: 49.72 %\n",
+          "text": "Percentage of this 800m buffer zone that is reachable on a 800m walk: 49.72 %\n",
           "mimetype": "text/plain"
         }
       ]
+    },
+    {
+      "id": "aa06f9d3-c67a-4c1b-a6c8-7cdaafc1b56e",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
     }
   ]
 }

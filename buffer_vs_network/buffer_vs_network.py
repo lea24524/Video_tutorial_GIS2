@@ -7,8 +7,16 @@ app = marimo.App()
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    # Comparing a buffer with a network
-    ## How far can I go on a 800m walk from Uni Graz?
+    # Comparing a circular buffer with the street network
+    ## How far can I go on a 800m walk from Uni Graz compared to 800m linear distance?
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    Using networkx function ego_graph
     """)
     return
 
@@ -103,6 +111,7 @@ def _(Point, gpd, x, y):
 def _(graph_projected, nx, ox, start_node):
     # using the ego_graph function, we are finding all the parts of the network that can be reached within 800m walking distance of the starting node. 
     # the result is a smaller network
+    # ego_graph keeps only nodes within the 800m and the edges between nodes
 
     reach = nx.ego_graph(graph_projected, start_node, radius = 800, distance = "length")
     gdf_reach = ox.graph_to_gdfs(reach, nodes = False, edges = True)
@@ -141,7 +150,23 @@ def _(circle, gdf_full, gdf_reach, gpd, pt_node, shape):
 
 @app.cell
 def _(circle_area, shape_area):
-    print (f"Percentage of the 800m buffer zone that is actually reachable in a 800m walk: {shape_area/circle_area *100:.2f} %")
+    print (f"Percentage of this 800m buffer zone that is reachable on a 800m walk: {shape_area/circle_area *100:.2f} %")
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### Summary
+
+    ego_graph can be used to calculate service areas: regions you can reach from a location within a set distance or travel time
+
+    Importance of crs! This only works with a projected crs, when you work with distances in meters
+
+    Convex hull (shape_area) is only an approximation of the reachable area (includes spaces between streets)
+
+    Results also depend on quality and completeness of the OSM walking network
+    """)
     return
 
 
